@@ -1,0 +1,582 @@
+[
+  {
+    "id": 1,
+    "name": "TechNova",
+    "logo": "https://i.ibb.co.com/67XTr66k/download-1.jpg",
+    "location": "New York, USA",
+    "website": "https://technova.com",
+    "industry": "Software Development",
+    "jobs": [
+      {
+        "title": "Frontend Developer",
+        "bannerImage": "https://undraw.co/illustration/frontend_development",
+        "salary": "$70,000 - $90,000",
+        "jobType": "Full-time",
+        "description": "Join our frontend team to build scalable web applications.",
+        "requirements": [
+          "HTML, CSS, and JavaScript",
+          "React or Vue experience",
+          "REST API integration",
+          "Responsive design skills",
+          "Strong problem-solving abilities"
+        ],
+        "id": "job-01-1",
+        "location": "New York, USA"
+      },
+      {
+        "title": "Backend Developer",
+        "bannerImage": "https://undraw.co/illustration/backend_development",
+        "salary": "$85,000 - $105,000",
+        "jobType": "Full-time",
+        "description": "Build secure and scalable backend APIs.",
+        "requirements": [
+          "Node.js and Express",
+          "MongoDB/PostgreSQL",
+          "JWT and OAuth experience",
+          "API documentation (Swagger)",
+          "Unit testing"
+        ],
+        "id": "job-01-2",
+        "location": "New York, USA"
+      },
+      {
+        "title": "UI/UX Designer",
+        "bannerImage": "https://undraw.co/illustration/ui_ux_design",
+        "salary": "$65,000 - $80,000",
+        "jobType": "Full-time",
+        "description": "Design clean and intuitive user interfaces.",
+        "requirements": [
+          "Figma or Adobe XD skills",
+          "Wireframes and prototyping",
+          "UX research experience",
+          "Accessibility knowledge",
+          "Design systems"
+        ],
+        "id": "job-01-3",
+        "location": "New York, USA"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "InnoSoft",
+    "logo": "https://i.ibb.co.com/H9hy2fm/images-q-tbn-ANd9-Gc-RTe-UAUvy-Dha-YTg-Ug24ari-WBy-Eo-FVGFC5t-ZOQ-s.jpg",
+    "location": "San Francisco, USA",
+    "website": "https://innosoft.io",
+    "industry": "AI Solutions",
+    "jobs": [
+      {
+        "title": "Frontend Developer",
+        "bannerImage": "https://undraw.co/illustration/frontend_development",
+        "salary": "$70,000 - $90,000",
+        "jobType": "Full-time",
+        "description": "Join our frontend team to build scalable web applications.",
+        "requirements": [
+          "HTML, CSS, and JavaScript",
+          "React or Vue experience",
+          "REST API integration",
+          "Responsive design skills",
+          "Strong problem-solving abilities"
+        ],
+        "id": "job-02-1",
+        "location": "San Francisco, USA"
+      },
+      {
+        "title": "Backend Developer",
+        "bannerImage": "https://undraw.co/illustration/backend_development",
+        "salary": "$85,000 - $105,000",
+        "jobType": "Full-time",
+        "description": "Build secure and scalable backend APIs.",
+        "requirements": [
+          "Node.js and Express",
+          "MongoDB/PostgreSQL",
+          "JWT and OAuth experience",
+          "API documentation (Swagger)",
+          "Unit testing"
+        ],
+        "id": "job-02-2",
+        "location": "San Francisco, USA"
+      },
+      {
+        "title": "UI/UX Designer",
+        "bannerImage": "https://undraw.co/illustration/ui_ux_design",
+        "salary": "$65,000 - $80,000",
+        "jobType": "Full-time",
+        "description": "Design clean and intuitive user interfaces.",
+        "requirements": [
+          "Figma or Adobe XD skills",
+          "Wireframes and prototyping",
+          "UX research experience",
+          "Accessibility knowledge",
+          "Design systems"
+        ],
+        "id": "job-02-3",
+        "location": "San Francisco, USA"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "HealthPlus",
+    "logo": "https://i.ibb.co.com/Y7VVhzsn/download-3.jpg",
+    "location": "Chicago, USA",
+    "website": "https://healthplus.com",
+    "industry": "Healthcare Technology",
+    "jobs": [
+      {
+        "title": "Frontend Developer",
+        "bannerImage": "https://undraw.co/illustration/frontend_development",
+        "salary": "$70,000 - $90,000",
+        "jobType": "Full-time",
+        "description": "Join our frontend team to build scalable web applications.",
+        "requirements": [
+          "HTML, CSS, and JavaScript",
+          "React or Vue experience",
+          "REST API integration",
+          "Responsive design skills",
+          "Strong problem-solving abilities"
+        ],
+        "id": "job-03-1",
+        "location": "Chicago, USA"
+      },
+      {
+        "title": "Backend Developer",
+        "bannerImage": "https://undraw.co/illustration/backend_development",
+        "salary": "$85,000 - $105,000",
+        "jobType": "Full-time",
+        "description": "Build secure and scalable backend APIs.",
+        "requirements": [
+          "Node.js and Express",
+          "MongoDB/PostgreSQL",
+          "JWT and OAuth experience",
+          "API documentation (Swagger)",
+          "Unit testing"
+        ],
+        "id": "job-03-2",
+        "location": "Chicago, USA"
+      },
+      {
+        "title": "UI/UX Designer",
+        "bannerImage": "https://undraw.co/illustration/ui_ux_design",
+        "salary": "$65,000 - $80,000",
+        "jobType": "Full-time",
+        "description": "Design clean and intuitive user interfaces.",
+        "requirements": [
+          "Figma or Adobe XD skills",
+          "Wireframes and prototyping",
+          "UX research experience",
+          "Accessibility knowledge",
+          "Design systems"
+        ],
+        "id": "job-03-3",
+        "location": "Chicago, USA"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "EduTech",
+    "logo": "https://i.ibb.co.com/fmKpSbJ/download-4.jpg",
+    "location": "Boston, USA",
+    "website": "https://edutech.org",
+    "industry": "Educational Technology",
+    "jobs": [
+      {
+        "title": "Frontend Developer",
+        "bannerImage": "https://undraw.co/illustration/frontend_development",
+        "salary": "$70,000 - $90,000",
+        "jobType": "Full-time",
+        "description": "Join our frontend team to build scalable web applications.",
+        "requirements": [
+          "HTML, CSS, and JavaScript",
+          "React or Vue experience",
+          "REST API integration",
+          "Responsive design skills",
+          "Strong problem-solving abilities"
+        ],
+        "id": "job-04-1",
+        "location": "Boston, USA"
+      },
+      {
+        "title": "Backend Developer",
+        "bannerImage": "https://undraw.co/illustration/backend_development",
+        "salary": "$85,000 - $105,000",
+        "jobType": "Full-time",
+        "description": "Build secure and scalable backend APIs.",
+        "requirements": [
+          "Node.js and Express",
+          "MongoDB/PostgreSQL",
+          "JWT and OAuth experience",
+          "API documentation (Swagger)",
+          "Unit testing"
+        ],
+        "id": "job-04-2",
+        "location": "Boston, USA"
+      },
+      {
+        "title": "UI/UX Designer",
+        "bannerImage": "https://undraw.co/illustration/ui_ux_design",
+        "salary": "$65,000 - $80,000",
+        "jobType": "Full-time",
+        "description": "Design clean and intuitive user interfaces.",
+        "requirements": [
+          "Figma or Adobe XD skills",
+          "Wireframes and prototyping",
+          "UX research experience",
+          "Accessibility knowledge",
+          "Design systems"
+        ],
+        "id": "job-04-3",
+        "location": "Boston, USA"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "FinServe",
+    "logo": "https://i.ibb.co.com/hRHV47Hc/images-q-tbn-ANd9-Gc-Qf-La-X5-S-Vl-Mjw-Pjd-M6-Nt-EN93-I9-GRbp-Af-A-s.png",
+    "location": "London, UK",
+    "website": "https://finserve.co.uk",
+    "industry": "Financial Services",
+    "jobs": [
+      {
+        "title": "Frontend Developer",
+        "bannerImage": "https://undraw.co/illustration/frontend_development",
+        "salary": "$70,000 - $90,000",
+        "jobType": "Full-time",
+        "description": "Join our frontend team to build scalable web applications.",
+        "requirements": [
+          "HTML, CSS, and JavaScript",
+          "React or Vue experience",
+          "REST API integration",
+          "Responsive design skills",
+          "Strong problem-solving abilities"
+        ],
+        "id": "job-05-1",
+        "location": "London, UK"
+      },
+      {
+        "title": "Backend Developer",
+        "bannerImage": "https://undraw.co/illustration/backend_development",
+        "salary": "$85,000 - $105,000",
+        "jobType": "Full-time",
+        "description": "Build secure and scalable backend APIs.",
+        "requirements": [
+          "Node.js and Express",
+          "MongoDB/PostgreSQL",
+          "JWT and OAuth experience",
+          "API documentation (Swagger)",
+          "Unit testing"
+        ],
+        "id": "job-05-2",
+        "location": "London, UK"
+      },
+      {
+        "title": "UI/UX Designer",
+        "bannerImage": "https://undraw.co/illustration/ui_ux_design",
+        "salary": "$65,000 - $80,000",
+        "jobType": "Full-time",
+        "description": "Design clean and intuitive user interfaces.",
+        "requirements": [
+          "Figma or Adobe XD skills",
+          "Wireframes and prototyping",
+          "UX research experience",
+          "Accessibility knowledge",
+          "Design systems"
+        ],
+        "id": "job-05-3",
+        "location": "London, UK"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "GreenEnergy",
+    "logo": "https://i.ibb.co.com/4wgfpWwy/download.jpg",
+    "location": "Berlin, Germany",
+    "website": "https://greenenergy.de",
+    "industry": "Renewable Energy",
+    "jobs": [
+      {
+        "title": "Frontend Developer",
+        "bannerImage": "https://undraw.co/illustration/frontend_development",
+        "salary": "$70,000 - $90,000",
+        "jobType": "Full-time",
+        "description": "Join our frontend team to build scalable web applications.",
+        "requirements": [
+          "HTML, CSS, and JavaScript",
+          "React or Vue experience",
+          "REST API integration",
+          "Responsive design skills",
+          "Strong problem-solving abilities"
+        ],
+        "id": "job-06-1",
+        "location": "Berlin, Germany"
+      },
+      {
+        "title": "Backend Developer",
+        "bannerImage": "https://undraw.co/illustration/backend_development",
+        "salary": "$85,000 - $105,000",
+        "jobType": "Full-time",
+        "description": "Build secure and scalable backend APIs.",
+        "requirements": [
+          "Node.js and Express",
+          "MongoDB/PostgreSQL",
+          "JWT and OAuth experience",
+          "API documentation (Swagger)",
+          "Unit testing"
+        ],
+        "id": "job-06-2",
+        "location": "Berlin, Germany"
+      },
+      {
+        "title": "UI/UX Designer",
+        "bannerImage": "https://undraw.co/illustration/ui_ux_design",
+        "salary": "$65,000 - $80,000",
+        "jobType": "Full-time",
+        "description": "Design clean and intuitive user interfaces.",
+        "requirements": [
+          "Figma or Adobe XD skills",
+          "Wireframes and prototyping",
+          "UX research experience",
+          "Accessibility knowledge",
+          "Design systems"
+        ],
+        "id": "job-06-3",
+        "location": "Berlin, Germany"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "AutoDrive",
+    "logo": "https://i.ibb.co.com/Vpc3PT7W/images-q-tbn-ANd9-Gc-T9c6ao-TMFIb-Tf-Et4-Vf-R3-Vm-HOe0-Xk-RKDGjc3-A-s.jpg",
+    "location": "Tokyo, Japan",
+    "website": "https://autodrive.jp",
+    "industry": "Automotive Technology",
+    "jobs": [
+      {
+        "title": "Frontend Developer",
+        "bannerImage": "https://undraw.co/illustration/frontend_development",
+        "salary": "$70,000 - $90,000",
+        "jobType": "Full-time",
+        "description": "Join our frontend team to build scalable web applications.",
+        "requirements": [
+          "HTML, CSS, and JavaScript",
+          "React or Vue experience",
+          "REST API integration",
+          "Responsive design skills",
+          "Strong problem-solving abilities"
+        ],
+        "id": "job-07-1",
+        "location": "Tokyo, Japan"
+      },
+      {
+        "title": "Backend Developer",
+        "bannerImage": "https://undraw.co/illustration/backend_development",
+        "salary": "$85,000 - $105,000",
+        "jobType": "Full-time",
+        "description": "Build secure and scalable backend APIs.",
+        "requirements": [
+          "Node.js and Express",
+          "MongoDB/PostgreSQL",
+          "JWT and OAuth experience",
+          "API documentation (Swagger)",
+          "Unit testing"
+        ],
+        "id": "job-07-2",
+        "location": "Tokyo, Japan"
+      },
+      {
+        "title": "UI/UX Designer",
+        "bannerImage": "https://undraw.co/illustration/ui_ux_design",
+        "salary": "$65,000 - $80,000",
+        "jobType": "Full-time",
+        "description": "Design clean and intuitive user interfaces.",
+        "requirements": [
+          "Figma or Adobe XD skills",
+          "Wireframes and prototyping",
+          "UX research experience",
+          "Accessibility knowledge",
+          "Design systems"
+        ],
+        "id": "job-07-3",
+        "location": "Tokyo, Japan"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "AgriCorp",
+    "logo": "https://i.ibb.co.com/B2HWsBRj/images-q-tbn-ANd9-Gc-Scs-X-Nrzbrwi-MBPHw-D68h-p1p-Cm-Th-Pq-C80-A-s.png",
+    "location": "Sydney, Australia",
+    "website": "https://agricorp.au",
+    "industry": "Agricultural Technology",
+    "jobs": [
+      {
+        "title": "Frontend Developer",
+        "bannerImage": "https://undraw.co/illustration/frontend_development",
+        "salary": "$70,000 - $90,000",
+        "jobType": "Full-time",
+        "description": "Join our frontend team to build scalable web applications.",
+        "requirements": [
+          "HTML, CSS, and JavaScript",
+          "React or Vue experience",
+          "REST API integration",
+          "Responsive design skills",
+          "Strong problem-solving abilities"
+        ],
+        "id": "job-08-1",
+        "location": "Sydney, Australia"
+      },
+      {
+        "title": "Backend Developer",
+        "bannerImage": "https://undraw.co/illustration/backend_development",
+        "salary": "$85,000 - $105,000",
+        "jobType": "Full-time",
+        "description": "Build secure and scalable backend APIs.",
+        "requirements": [
+          "Node.js and Express",
+          "MongoDB/PostgreSQL",
+          "JWT and OAuth experience",
+          "API documentation (Swagger)",
+          "Unit testing"
+        ],
+        "id": "job-08-2",
+        "location": "Sydney, Australia"
+      },
+      {
+        "title": "UI/UX Designer",
+        "bannerImage": "https://undraw.co/illustration/ui_ux_design",
+        "salary": "$65,000 - $80,000",
+        "jobType": "Full-time",
+        "description": "Design clean and intuitive user interfaces.",
+        "requirements": [
+          "Figma or Adobe XD skills",
+          "Wireframes and prototyping",
+          "UX research experience",
+          "Accessibility knowledge",
+          "Design systems"
+        ],
+        "id": "job-08-3",
+        "location": "Sydney, Australia"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "MediCare",
+    "logo": "https://i.ibb.co.com/fdx6W0sB/images.jpg",
+    "location": "Toronto, Canada",
+    "website": "https://medicare.ca",
+    "industry": "Healthcare Services",
+    "jobs": [
+      {
+        "title": "Frontend Developer",
+        "bannerImage": "https://undraw.co/illustration/frontend_development",
+        "salary": "$70,000 - $90,000",
+        "jobType": "Full-time",
+        "description": "Join our frontend team to build scalable web applications.",
+        "requirements": [
+          "HTML, CSS, and JavaScript",
+          "React or Vue experience",
+          "REST API integration",
+          "Responsive design skills",
+          "Strong problem-solving abilities"
+        ],
+        "id": "job-09-1",
+        "location": "Toronto, Canada"
+      },
+      {
+        "title": "Backend Developer",
+        "bannerImage": "https://undraw.co/illustration/backend_development",
+        "salary": "$85,000 - $105,000",
+        "jobType": "Full-time",
+        "description": "Build secure and scalable backend APIs.",
+        "requirements": [
+          "Node.js and Express",
+          "MongoDB/PostgreSQL",
+          "JWT and OAuth experience",
+          "API documentation (Swagger)",
+          "Unit testing"
+        ],
+        "id": "job-09-2",
+        "location": "Toronto, Canada"
+      },
+      {
+        "title": "UI/UX Designer",
+        "bannerImage": "https://undraw.co/illustration/ui_ux_design",
+        "salary": "$65,000 - $80,000",
+        "jobType": "Full-time",
+        "description": "Design clean and intuitive user interfaces.",
+        "requirements": [
+          "Figma or Adobe XD skills",
+          "Wireframes and prototyping",
+          "UX research experience",
+          "Accessibility knowledge",
+          "Design systems"
+        ],
+        "id": "job-09-3",
+        "location": "Toronto, Canada"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "TravelMate",
+    "logo": "https://i.ibb.co.com/20gM4QVC/images-q-tbn-ANd9-Gc-Sjai1q262ki-DSr85-T9-Vqw-Mj-Qjx-Lph-J6-NHI2w-s.png",
+    "location": "Rome, Italy",
+    "website": "https://travelmate.it",
+    "industry": "Travel and Tourism",
+    "jobs": [
+      {
+        "title": "Frontend Developer",
+        "bannerImage": "https://undraw.co/illustration/frontend_development",
+        "salary": "$70,000 - $90,000",
+        "jobType": "Full-time",
+        "description": "Join our frontend team to build scalable web applications.",
+        "requirements": [
+          "HTML, CSS, and JavaScript",
+          "React or Vue experience",
+          "REST API integration",
+          "Responsive design skills",
+          "Strong problem-solving abilities"
+        ],
+        "id": "job-10-1",
+        "location": "Rome, Italy"
+      },
+      {
+        "title": "Backend Developer",
+        "bannerImage": "https://undraw.co/illustration/backend_development",
+        "salary": "$85,000 - $105,000",
+        "jobType": "Full-time",
+        "description": "Build secure and scalable backend APIs.",
+        "requirements": [
+          "Node.js and Express",
+          "MongoDB/PostgreSQL",
+          "JWT and OAuth experience",
+          "API documentation (Swagger)",
+          "Unit testing"
+        ],
+        "id": "job-10-2",
+        "location": "Rome, Italy"
+      },
+      {
+        "title": "UI/UX Designer",
+        "bannerImage": "https://undraw.co/illustration/ui_ux_design",
+        "salary": "$65,000 - $80,000",
+        "jobType": "Full-time",
+        "description": "Design clean and intuitive user interfaces.",
+        "requirements": [
+          "Figma or Adobe XD skills",
+          "Wireframes and prototyping",
+          "UX research experience",
+          "Accessibility knowledge",
+          "Design systems"
+        ],
+        "id": "job-10-3",
+        "location": "Rome, Italy"
+      }
+    ]
+  }
+]
